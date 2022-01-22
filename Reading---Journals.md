@@ -18,4 +18,16 @@ Similar to what is said above, **hexadecimal has 16 different possible variables
 
 ## Singed and Unsigned Numbers
 
-Computers are 
+Computers use something called **bits** or **binary digits** in order to store information. This can either be a 0 or a 1. 
+
+**Word** is a piece of information with a defined length that CPUs can process quickly? There has been a progression from 32 bit words to 64 bit words as the power of CPUs increase.
+
+The rightmost side of a word is called the **least significant bit** and the leftmost side of a word is called the **most significant bit** (why is that? Is there a particular part of the word that is significant?). Having 32 bits leads to 4,294,967,295 possibilities for what that word could say. With x amount of bits, the number range is 0 to (2^x) - 1.
+
+If the word is complemented, then it is perceived as negative by the computer? If the left side of a word is a 1, then the entire value of the word is negative. 
+
+In order to fill in the space of the word, we add 0s until the word is filled up. In order to make a negative number, you can also just reverse every 1 to a 0 and 0 to a 1? But you have to add a 1 to the end of it?
+
+## Binary Numbers and Base Systems as Fast as Possible
+
+Computers have two states for processing information - they can either turn electricity on or off (binary). Similar to decimal, which has 10 symbols that can be placed in a single part of a number, binary has 2 symbols that can be placed in a single part of a number. **Positional Notation** is the process of using the same symbols in different places to achieve different results. We use base 10 because we have 10 fingers, however other base systems can be considered better for basic math. **Alphanumeric** is the idea of putting in letters to represent digits higher than 9, instead of repeating the same digits. 
