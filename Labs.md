@@ -1,3 +1,21 @@
+# Lab 2: Creating a Virtual Machine
+
+## Summary
+
+I was able to remotely connect to a computer within Skiff. I did this by first determining the IP address of the network my computer was connected to, and because my computer was connected to the Champlain network, I was able to remotely connect to the computer connected to the same network.
+
+## Commands
+
+See below (Lab 1), essentially I used the same commands
+
+## Definitions
+
+**Remote Desktop Connection**: The program installed on Windows computers to allow remote connection to other computers, provided they are on and you have login credentials.
+
+## Problems and Solutions
+
+Again, the computer I wanted to use, Skiff 100-15, was currently off. In order to resolve this, I instead connected to SKIFF 100-16
+
 # Lab 1: Connecting to Skiff Remotely
 
 ## Summary
