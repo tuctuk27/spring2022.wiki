@@ -1,3 +1,17 @@
+# Lab 3: Data Types and Representation
+
+## Summary
+
+I downloaded a file in txt, pdf, and docx format and opened them up in a hex editor to look at where the text appears. I then opened an image file and answer questions about them.
+
+## Commands and Definitions
+
+**Hexed.it**: A program that can open a file into hex symbols, allowing someone to look at what a file is made up of
+
+## Problems and Solutions
+
+No real problems for this lab
+
 # Lab 2: Creating a Virtual Machine
 
 ## Summary
