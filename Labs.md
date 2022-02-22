@@ -1,3 +1,5 @@
+[[Lab - Storage]]
+
 # Lab 3: Data Types and Representation
 
 ## Summary
