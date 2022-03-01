@@ -1,3 +1,5 @@
+[[Hardware Compatibility]]
+
 [[Secondary Storage - Drive Partitioning]]
 
 [[Lab - Storage]]
