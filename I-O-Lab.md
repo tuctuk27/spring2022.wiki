@@ -1,0 +1,3 @@
+# I/O Lab
+
+Htop is basically a way to monitor applications. However, this application is different than the default one installed onto Linux machines because it actively displays and collects data at the same time, as opposed to having to wait for all of the data to be downloaded. Once downloaded, you are able to see all of the functions of this application, which are the PID, the amount of CPU percentage the task is taking up, and amount of memory percentage it is taking up, and much more. You are also able to use this program to cancel any of these tasks or get more details on them.
